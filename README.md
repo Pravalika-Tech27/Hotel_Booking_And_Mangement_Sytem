@@ -4,11 +4,11 @@
 
 # Wipro TalentNext — Phase 2
 
-**Single unified repository containing all Spring Boot lab practice exercises and the full-stack Hotel Booking and Management System capstone project.**
+
 
 </div>
 
----
+
 
 ## Repository Structure
 
