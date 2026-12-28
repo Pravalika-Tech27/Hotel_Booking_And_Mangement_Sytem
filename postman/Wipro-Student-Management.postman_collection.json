@@ -1,0 +1,248 @@
+{
+  "info": {
+    "name": "Wipro TalentNext - Student Management Backend (Exercises 1-4)",
+    "description": "Postman collection covering all four Wipro TalentNext backend lab exercises.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Exercise 1 - Spring REST API (8081)",
+      "item": [
+        {
+          "name": "GET All Students",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8081/students"
+          }
+        },
+        {
+          "name": "GET Student By ID",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8081/students/101"
+          }
+        },
+        {
+          "name": "POST Create Student",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentName\": \"Meera Krishnan\",\n  \"department\": \"CSE\",\n  \"email\": \"meera.k@wipro.edu\",\n  \"marks\": 90.5\n}"
+            },
+            "url": "http://localhost:8081/students"
+          }
+        },
+        {
+          "name": "PUT Update Student",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentName\": \"Aarav Sharma\",\n  \"department\": \"AI\",\n  \"email\": \"aarav.sharma@wipro.edu\",\n  \"marks\": 93.0\n}"
+            },
+            "url": "http://localhost:8081/students/101"
+          }
+        },
+        {
+          "name": "DELETE Student",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:8081/students/105"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exercise 2 - Spring Data JPA & MySQL (8082)",
+      "item": [
+        {
+          "name": "POST Save Student",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentName\": \"Vikram Joshi\",\n  \"department\": \"IT\",\n  \"email\": \"vikram.joshi@wipro.edu\",\n  \"marks\": 79.5\n}"
+            },
+            "url": "http://localhost:8082/students"
+          }
+        },
+        {
+          "name": "GET All Students",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8082/students"
+          }
+        },
+        {
+          "name": "GET Student By ID",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8082/students/1"
+          }
+        },
+        {
+          "name": "GET By Department",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8082/students/department/CSE"
+          }
+        },
+        {
+          "name": "GET By Student Name",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8082/students/name/Priya%20Nair"
+          }
+        },
+        {
+          "name": "GET By Marks Greater Than",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8082/students/marks/above/85"
+          }
+        },
+        {
+          "name": "DELETE Student",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:8082/students/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exercise 3 - Advanced JPA Operations (8083)",
+      "item": [
+        {
+          "name": "GET Students Page (page=0, size=5)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/page?page=0&size=5"
+          }
+        },
+        {
+          "name": "GET Sort By studentName",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/sort?field=studentName"
+          }
+        },
+        {
+          "name": "GET Sort By marks (DESC)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/sort?field=marks&direction=desc"
+          }
+        },
+        {
+          "name": "GET By Department",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/department/CSE"
+          }
+        },
+        {
+          "name": "GET Top Performers (JPQL)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/top-performers?minMarks=85"
+          }
+        },
+        {
+          "name": "GET By Course Name (JPQL Join)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/course/Spring%20Boot%20Microservices"
+          }
+        },
+        {
+          "name": "GET By City (JPQL)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/city/Hyderabad"
+          }
+        },
+        {
+          "name": "GET Department Statistics (JPQL Group By)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8083/students/department-stats"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exercise 4 - Exception Handling & Validation (8084)",
+      "item": [
+        {
+          "name": "GET All Students",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8084/students"
+          }
+        },
+        {
+          "name": "GET Missing Student (404)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8084/students/9999"
+          }
+        },
+        {
+          "name": "POST Valid Student (201)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentId\": 201,\n  \"studentName\": \"Ananya Gupta\",\n  \"department\": \"IT\",\n  \"email\": \"ananya.gupta@wipro.edu\",\n  \"marks\": 86.0\n}"
+            },
+            "url": "http://localhost:8084/students"
+          }
+        },
+        {
+          "name": "POST Duplicate Student ID (409)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentId\": 101,\n  \"studentName\": \"Duplicate User\",\n  \"department\": \"CSE\",\n  \"email\": \"dup@wipro.edu\",\n  \"marks\": 75.0\n}"
+            },
+            "url": "http://localhost:8084/students"
+          }
+        },
+        {
+          "name": "POST Validation Failure (400)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentName\": \"\",\n  \"department\": \"CSE\",\n  \"email\": \"invalid-email\",\n  \"marks\": 150\n}"
+            },
+            "url": "http://localhost:8084/students"
+          }
+        },
+        {
+          "name": "PATCH Invalid Marks (400)",
+          "request": {
+            "method": "PATCH",
+            "url": "http://localhost:8084/students/101/marks?marks=-5"
+          }
+        },
+        {
+          "name": "DELETE Student (204)",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:8084/students/201"
+          }
+        }
+      ]
+    }
+  ]
+}
