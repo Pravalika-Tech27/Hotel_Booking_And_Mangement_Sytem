@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "id": "A-1",
+      "name": "Kavya Menon",
+      "email": "admin@madhupadma.in",
+      "passwordHash": "$2a$10$FZdqXNCOv9ffPzaEi0E0T.xiBYCuuhvn4x4asJvIesB9rJ3oI55ui",
+      "phone": "+91 90000 11111",
+      "address": "",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "role": "ROLE_ADMIN",
+      "createdAt": "2026-12-27T07:45:55.317Z"
+    },
+    {
+      "id": "C-1001",
+      "name": "Ananya Rao",
+      "email": "ananya@example.com",
+      "passwordHash": "$2a$10$pm2iTmCyfTMxFyn5DcLLXOhcACG3KKl/fgo4BMhndIWKeMz.bgtUe",
+      "phone": "+91 98450 12345",
+      "address": "12 Lavelle Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "role": "ROLE_USER",
+      "createdAt": "2026-12-27T07:45:55.432Z"
+    },
+    {
+      "id": "C-ED9BCC7B",
+      "name": "Test Student",
+      "email": "student-1798357559456@example.com",
+      "passwordHash": "$2a$10$Aww04G.lzF2DBxFqYihNIOJNOFcGjWtWbCsc0VwMeqZZ2nL2rd9fm",
+      "phone": "",
+      "address": "",
+      "city": "Hyderabad",
+      "state": "",
+      "country": "India",
+      "role": "ROLE_USER",
+      "createdAt": "2026-12-27T07:45:59.644Z"
+    },
+    {
+      "id": "C-60C99DA6",
+      "name": "Test Student",
+      "email": "student-1798357822507@example.com",
+      "passwordHash": "$2a$10$5OFFIW4qnSFlGDXgDc/VQOSyy2XTVeKsYFCTg2Br0HvjNVq0UqWDK",
+      "phone": "",
+      "address": "",
+      "city": "Hyderabad",
+      "state": "",
+      "country": "India",
+      "role": "ROLE_USER",
+      "createdAt": "2026-12-27T07:50:22.637Z"
+    },
+    {
+      "id": "C-C7243B41",
+      "name": "BADE PRAVALIKA",
+      "email": "pravalikabade1@gmail.com",
+      "passwordHash": "$2a$10$.u2DUp8ktj5JiBSCDg.hIeZHPi3BKvj2hVz1jdcdTZYdlSIjYKMOu",
+      "phone": "9346871806",
+      "address": "",
+      "city": "",
+      "state": "",
+      "country": "India",
+      "role": "ROLE_USER",
+      "createdAt": "2026-12-27T07:57:34.523Z"
+    },
+    {
+      "id": "C-F6B21A9E",
+      "name": "Test Student",
+      "email": "student-1798439021296@example.com",
+      "passwordHash": "$2a$10$kW9ixvCzTukYVuVFWvVLGO8JUoWfSUFqkQrrgzDGgLa18ED4F2T5u",
+      "phone": "",
+      "address": "",
+      "city": "Hyderabad",
+      "state": "",
+      "country": "India",
+      "role": "ROLE_USER",
+      "createdAt": "2026-12-28T06:23:41.467Z"
+    }
+  ],
+  "refreshTokens": [
+    {
+      "token": "7054ed4a7776c41f74eb75069bc35a74c071f9393e2c82a66a7c12fa5e92cd2f72e16bdb",
+      "userId": "C-ED9BCC7B",
+      "expiresAt": "2027-01-03T07:45:59.658Z",
+      "revoked": false
+    },
+    {
+      "token": "c3499afa14226f8603502d619fbfc09bc73ed878fece5f89712cc25d705a185e1a181954",
+      "userId": "A-1",
+      "expiresAt": "2027-01-03T07:46:00.579Z",
+      "revoked": false
+    },
+    {
+      "token": "c067fe349a82e29ea035732f512ad9d4e804462c67dad639c0c0c39051fcebb95d8f2090",
+      "userId": "C-60C99DA6",
+      "expiresAt": "2027-01-03T07:50:22.644Z",
+      "revoked": false
+    },
+    {
+      "token": "10fa2b4b9f512f6907dec505a5c6668d4f72b11a172905897af528e8fe8f1547b40a0034",
+      "userId": "A-1",
+      "expiresAt": "2027-01-03T07:50:22.993Z",
+      "revoked": false
+    },
+    {
+      "token": "54836ef2c674e51b0b120081bf593e9041ee960c054bbcba1d384201a8e3e4815fa10d9c",
+      "userId": "C-F6B21A9E",
+      "expiresAt": "2027-01-04T06:23:41.486Z",
+      "revoked": false
+    },
+    {
+      "token": "60b0e2a81e378cc06c6658470ef377f0c57dc75fddc990e1c3c15001f64031cc4a0a5c6f",
+      "userId": "A-1",
+      "expiresAt": "2027-01-04T06:23:42.057Z",
+      "revoked": false
+    },
+    {
+      "token": "fa4135d5710c733936da41b49eb03638c7d122fb8e9f157b01b7468652abeb308f7a1343",
+      "userId": "C-1001",
+      "expiresAt": "2027-01-04T06:24:50.864Z",
+      "revoked": false
+    }
+  ]
+}

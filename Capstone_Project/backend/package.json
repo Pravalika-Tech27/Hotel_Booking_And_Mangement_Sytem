@@ -1,0 +1,24 @@
+{
+  "name": "madhupadma-backend-microservices",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "MADHUPADMA Hotel Booking microservices backend (no Docker required). Supports local DB-per-service mode or PostgreSQL.",
+  "scripts": {
+    "start": "node start-all.js",
+    "gateway": "node api-gateway/server.js",
+    "auth": "node auth-service/server.js",
+    "hotel": "node hotel-service/server.js",
+    "booking": "node booking-service/server.js",
+    "payment": "node payment-service/server.js",
+    "test:e2e": "node tests/e2e.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  }
+}

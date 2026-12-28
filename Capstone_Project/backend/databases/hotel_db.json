@@ -1,0 +1,613 @@
+{
+  "hotels": [
+    {
+      "id": "azure-cove-goa",
+      "name": "Azure Cove Resort",
+      "city": "Goa",
+      "country": "India",
+      "address": "Candolim Beach Road, North Goa 403515",
+      "description": "A barefoot-luxury beach resort with whitewashed villas, a lagoon pool and sunsets over the Arabian Sea.",
+      "stars": 5,
+      "rating": 4.8,
+      "reviewCount": 1284,
+      "price": 8900,
+      "image": "/images/hotel-goa.png",
+      "gallery": [
+        "/images/hotel-goa.png",
+        "/images/hotel-lobby.png",
+        "/images/room-deluxe.png",
+        "/images/hotel-restaurant.png",
+        "/images/room-suite.png"
+      ],
+      "amenities": [
+        "wifi",
+        "pool",
+        "restaurant",
+        "parking",
+        "ac",
+        "spa",
+        "bar"
+      ],
+      "freeCancellation": true,
+      "breakfastIncluded": true,
+      "category": "Resort",
+      "coords": [
+        15.5183,
+        73.7625
+      ],
+      "rooms": [
+        {
+          "id": "azure-cove-goa-std",
+          "name": "Garden Twin",
+          "type": "Standard",
+          "description": "A bright, calm room with two single beds, a work desk and a rain shower.",
+          "price": 8900,
+          "capacity": 2,
+          "bedType": "2 Single beds",
+          "available": 6,
+          "image": "/images/room-standard.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Smart TV",
+            "Rain shower"
+          ]
+        },
+        {
+          "id": "azure-cove-goa-dlx",
+          "name": "Deluxe King",
+          "type": "Deluxe",
+          "description": "Spacious king room with a view, plush linens, a reading nook and a minibar.",
+          "price": 12905,
+          "capacity": 3,
+          "bedType": "1 King bed",
+          "available": 4,
+          "image": "/images/room-deluxe.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Minibar",
+            "View",
+            "Bathtub"
+          ]
+        },
+        {
+          "id": "azure-cove-goa-ste",
+          "name": "Signature Suite",
+          "type": "Suite",
+          "description": "Separate living room, butler service, lounge access and a deep soaking tub.",
+          "price": 20470,
+          "capacity": 4,
+          "bedType": "1 King bed + sofa bed",
+          "available": 2,
+          "image": "/images/room-suite.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Butler",
+            "Lounge access",
+            "Bathtub"
+          ]
+        }
+      ],
+      "tags": [
+        "beach",
+        "romantic",
+        "family",
+        "pool"
+      ]
+    },
+    {
+      "id": "marine-crest-mumbai",
+      "name": "Marine Crest Towers",
+      "city": "Mumbai",
+      "country": "India",
+      "address": "Marine Drive, Churchgate, Mumbai 400020",
+      "description": "Glass-and-steel high-rise on the Queen’s Necklace with sky bar and executive lounge.",
+      "stars": 5,
+      "rating": 4.6,
+      "reviewCount": 2109,
+      "price": 12400,
+      "image": "/images/hotel-mumbai.png",
+      "gallery": [
+        "/images/hotel-mumbai.png",
+        "/images/hotel-lobby.png",
+        "/images/room-deluxe.png",
+        "/images/hotel-restaurant.png",
+        "/images/room-suite.png"
+      ],
+      "amenities": [
+        "wifi",
+        "pool",
+        "restaurant",
+        "parking",
+        "ac",
+        "gym",
+        "bar"
+      ],
+      "freeCancellation": false,
+      "breakfastIncluded": true,
+      "category": "Business",
+      "coords": [
+        18.9432,
+        72.8235
+      ],
+      "rooms": [
+        {
+          "id": "marine-crest-mumbai-std",
+          "name": "Garden Twin",
+          "type": "Standard",
+          "description": "A bright, calm room with two single beds, a work desk and a rain shower.",
+          "price": 12400,
+          "capacity": 2,
+          "bedType": "2 Single beds",
+          "available": 6,
+          "image": "/images/room-standard.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Smart TV",
+            "Rain shower"
+          ]
+        },
+        {
+          "id": "marine-crest-mumbai-dlx",
+          "name": "Deluxe King",
+          "type": "Deluxe",
+          "description": "Spacious king room with a view, plush linens, a reading nook and a minibar.",
+          "price": 17980,
+          "capacity": 3,
+          "bedType": "1 King bed",
+          "available": 4,
+          "image": "/images/room-deluxe.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Minibar",
+            "View",
+            "Bathtub"
+          ]
+        },
+        {
+          "id": "marine-crest-mumbai-ste",
+          "name": "Signature Suite",
+          "type": "Suite",
+          "description": "Separate living room, butler service, lounge access and a deep soaking tub.",
+          "price": 28520,
+          "capacity": 4,
+          "bedType": "1 King bed + sofa bed",
+          "available": 2,
+          "image": "/images/room-suite.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Butler",
+            "Lounge access",
+            "Bathtub"
+          ]
+        }
+      ],
+      "tags": [
+        "business",
+        "city",
+        "nightlife",
+        "sea view"
+      ]
+    },
+    {
+      "id": "backwater-haven-kerala",
+      "name": "Backwater Haven",
+      "city": "Alleppey",
+      "country": "India",
+      "address": "Punnamada Lake, Alappuzha, Kerala 688006",
+      "description": "Teak cottages on stilts over the Vembanad backwaters with Ayurvedic spa and canoe rides.",
+      "stars": 4,
+      "rating": 4.7,
+      "reviewCount": 864,
+      "price": 6200,
+      "image": "/images/hotel-kerala.png",
+      "gallery": [
+        "/images/hotel-kerala.png",
+        "/images/hotel-lobby.png",
+        "/images/room-deluxe.png",
+        "/images/hotel-restaurant.png",
+        "/images/room-suite.png"
+      ],
+      "amenities": [
+        "wifi",
+        "pool",
+        "restaurant",
+        "ac",
+        "spa"
+      ],
+      "freeCancellation": true,
+      "breakfastIncluded": true,
+      "category": "Boutique",
+      "coords": [
+        9.5,
+        76.34
+      ],
+      "rooms": [
+        {
+          "id": "backwater-haven-kerala-std",
+          "name": "Garden Twin",
+          "type": "Standard",
+          "description": "A bright, calm room with two single beds, a work desk and a rain shower.",
+          "price": 6200,
+          "capacity": 2,
+          "bedType": "2 Single beds",
+          "available": 6,
+          "image": "/images/room-standard.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Smart TV",
+            "Rain shower"
+          ]
+        },
+        {
+          "id": "backwater-haven-kerala-dlx",
+          "name": "Deluxe King",
+          "type": "Deluxe",
+          "description": "Spacious king room with a view, plush linens, a reading nook and a minibar.",
+          "price": 8990,
+          "capacity": 3,
+          "bedType": "1 King bed",
+          "available": 4,
+          "image": "/images/room-deluxe.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Minibar",
+            "View",
+            "Bathtub"
+          ]
+        },
+        {
+          "id": "backwater-haven-kerala-ste",
+          "name": "Signature Suite",
+          "type": "Suite",
+          "description": "Separate living room, butler service, lounge access and a deep soaking tub.",
+          "price": 14260,
+          "capacity": 4,
+          "bedType": "1 King bed + sofa bed",
+          "available": 2,
+          "image": "/images/room-suite.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Butler",
+            "Lounge access",
+            "Bathtub"
+          ]
+        }
+      ],
+      "tags": [
+        "nature",
+        "wellness",
+        "romantic",
+        "quiet",
+        "kerala"
+      ]
+    },
+    {
+      "id": "rosewater-haveli-jaipur",
+      "name": "Rosewater Haveli",
+      "city": "Jaipur",
+      "country": "India",
+      "address": "Amer Road, Pink City, Jaipur 302002",
+      "description": "A restored 19th-century sandstone haveli with frescoes, courtyard pool and rooftop dining.",
+      "stars": 5,
+      "rating": 4.9,
+      "reviewCount": 731,
+      "price": 10500,
+      "image": "/images/hotel-jaipur.png",
+      "gallery": [
+        "/images/hotel-jaipur.png",
+        "/images/hotel-lobby.png",
+        "/images/room-deluxe.png",
+        "/images/hotel-restaurant.png",
+        "/images/room-suite.png"
+      ],
+      "amenities": [
+        "wifi",
+        "pool",
+        "restaurant",
+        "parking",
+        "ac",
+        "spa"
+      ],
+      "freeCancellation": true,
+      "breakfastIncluded": false,
+      "category": "Heritage",
+      "coords": [
+        26.9855,
+        75.8513
+      ],
+      "rooms": [
+        {
+          "id": "rosewater-haveli-jaipur-std",
+          "name": "Garden Twin",
+          "type": "Standard",
+          "description": "A bright, calm room with two single beds, a work desk and a rain shower.",
+          "price": 10500,
+          "capacity": 2,
+          "bedType": "2 Single beds",
+          "available": 6,
+          "image": "/images/room-standard.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Smart TV",
+            "Rain shower"
+          ]
+        },
+        {
+          "id": "rosewater-haveli-jaipur-dlx",
+          "name": "Deluxe King",
+          "type": "Deluxe",
+          "description": "Spacious king room with a view, plush linens, a reading nook and a minibar.",
+          "price": 15225,
+          "capacity": 3,
+          "bedType": "1 King bed",
+          "available": 4,
+          "image": "/images/room-deluxe.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Minibar",
+            "View",
+            "Bathtub"
+          ]
+        },
+        {
+          "id": "rosewater-haveli-jaipur-ste",
+          "name": "Signature Suite",
+          "type": "Suite",
+          "description": "Separate living room, butler service, lounge access and a deep soaking tub.",
+          "price": 24150,
+          "capacity": 4,
+          "bedType": "1 King bed + sofa bed",
+          "available": 2,
+          "image": "/images/room-suite.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Butler",
+            "Lounge access",
+            "Bathtub"
+          ]
+        }
+      ],
+      "tags": [
+        "heritage",
+        "culture",
+        "romantic"
+      ]
+    },
+    {
+      "id": "pinecrest-lodge-manali",
+      "name": "Pinecrest Lodge",
+      "city": "Manali",
+      "country": "India",
+      "address": "Old Manali Road, Kullu, Himachal Pradesh 175131",
+      "description": "Timber lodge among deodars with fireplaces, heated plunge pool and guided treks.",
+      "stars": 4,
+      "rating": 4.5,
+      "reviewCount": 512,
+      "price": 5400,
+      "image": "/images/hotel-manali.png",
+      "gallery": [
+        "/images/hotel-manali.png",
+        "/images/hotel-lobby.png",
+        "/images/room-deluxe.png",
+        "/images/hotel-restaurant.png",
+        "/images/room-suite.png"
+      ],
+      "amenities": [
+        "wifi",
+        "restaurant",
+        "parking",
+        "spa"
+      ],
+      "freeCancellation": true,
+      "breakfastIncluded": true,
+      "category": "Lodge",
+      "coords": [
+        32.2432,
+        77.1892
+      ],
+      "rooms": [
+        {
+          "id": "pinecrest-lodge-manali-std",
+          "name": "Garden Twin",
+          "type": "Standard",
+          "description": "A bright, calm room with two single beds, a work desk and a rain shower.",
+          "price": 5400,
+          "capacity": 2,
+          "bedType": "2 Single beds",
+          "available": 6,
+          "image": "/images/room-standard.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Smart TV",
+            "Rain shower"
+          ]
+        },
+        {
+          "id": "pinecrest-lodge-manali-dlx",
+          "name": "Deluxe King",
+          "type": "Deluxe",
+          "description": "Spacious king room with a view, plush linens, a reading nook and a minibar.",
+          "price": 7830,
+          "capacity": 3,
+          "bedType": "1 King bed",
+          "available": 4,
+          "image": "/images/room-deluxe.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Minibar",
+            "View",
+            "Bathtub"
+          ]
+        },
+        {
+          "id": "pinecrest-lodge-manali-ste",
+          "name": "Signature Suite",
+          "type": "Suite",
+          "description": "Separate living room, butler service, lounge access and a deep soaking tub.",
+          "price": 12420,
+          "capacity": 4,
+          "bedType": "1 King bed + sofa bed",
+          "available": 2,
+          "image": "/images/room-suite.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Butler",
+            "Lounge access",
+            "Bathtub"
+          ]
+        }
+      ],
+      "tags": [
+        "mountains",
+        "adventure",
+        "family",
+        "snow"
+      ]
+    },
+    {
+      "id": "garden-atrium-bangalore",
+      "name": "The Garden Atrium",
+      "city": "Bangalore",
+      "country": "India",
+      "address": "MG Road, Ashok Nagar, Bengaluru 560001",
+      "description": "Green-roofed business hotel with a five-storey garden atrium and rooftop brewery.",
+      "stars": 3,
+      "rating": 4.3,
+      "reviewCount": 1530,
+      "price": 4200,
+      "image": "/images/hotel-bangalore.png",
+      "gallery": [
+        "/images/hotel-bangalore.png",
+        "/images/hotel-lobby.png",
+        "/images/room-deluxe.png",
+        "/images/hotel-restaurant.png",
+        "/images/room-suite.png"
+      ],
+      "amenities": [
+        "wifi",
+        "restaurant",
+        "parking",
+        "ac",
+        "gym"
+      ],
+      "freeCancellation": false,
+      "breakfastIncluded": false,
+      "category": "Business",
+      "coords": [
+        12.9756,
+        77.6066
+      ],
+      "rooms": [
+        {
+          "id": "garden-atrium-bangalore-std",
+          "name": "Garden Twin",
+          "type": "Standard",
+          "description": "A bright, calm room with two single beds, a work desk and a rain shower.",
+          "price": 4200,
+          "capacity": 2,
+          "bedType": "2 Single beds",
+          "available": 6,
+          "image": "/images/room-standard.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Smart TV",
+            "Rain shower"
+          ]
+        },
+        {
+          "id": "garden-atrium-bangalore-dlx",
+          "name": "Deluxe King",
+          "type": "Deluxe",
+          "description": "Spacious king room with a view, plush linens, a reading nook and a minibar.",
+          "price": 6090,
+          "capacity": 3,
+          "bedType": "1 King bed",
+          "available": 4,
+          "image": "/images/room-deluxe.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Minibar",
+            "View",
+            "Bathtub"
+          ]
+        },
+        {
+          "id": "garden-atrium-bangalore-ste",
+          "name": "Signature Suite",
+          "type": "Suite",
+          "description": "Separate living room, butler service, lounge access and a deep soaking tub.",
+          "price": 9660,
+          "capacity": 4,
+          "bedType": "1 King bed + sofa bed",
+          "available": 2,
+          "image": "/images/room-suite.png",
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Butler",
+            "Lounge access",
+            "Bathtub"
+          ]
+        }
+      ],
+      "tags": [
+        "business",
+        "city",
+        "budget",
+        "bengaluru"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "O-1",
+      "name": "Winter Escape",
+      "code": "WINTER15",
+      "discountType": "Percentage",
+      "value": 15,
+      "minAmount": 10000,
+      "startDate": "2026-12-01",
+      "endDate": "2027-02-28",
+      "status": "Active"
+    },
+    {
+      "id": "O-2",
+      "name": "First Stay",
+      "code": "WELCOME1000",
+      "discountType": "Flat",
+      "value": 1000,
+      "minAmount": 5000,
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "status": "Active"
+    },
+    {
+      "id": "O-3",
+      "name": "Monsoon Retreat",
+      "code": "MONSOON20",
+      "discountType": "Percentage",
+      "value": 20,
+      "minAmount": 15000,
+      "startDate": "2026-06-01",
+      "endDate": "2026-09-30",
+      "status": "Inactive"
+    }
+  ]
+}

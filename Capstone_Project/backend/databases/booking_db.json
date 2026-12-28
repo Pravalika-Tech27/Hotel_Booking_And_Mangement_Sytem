@@ -1,0 +1,123 @@
+{
+  "bookings": [
+    {
+      "id": "AUR-24911",
+      "userId": "C-F6B21A9E",
+      "hotelId": "azure-cove-goa",
+      "hotelName": "Azure Cove Resort",
+      "roomName": "1× Deluxe King",
+      "roomsReserved": [
+        {
+          "roomId": "azure-cove-goa-dlx",
+          "quantity": 1
+        }
+      ],
+      "guestName": "Test Student",
+      "guestEmail": "student-1798439021296@example.com",
+      "guestPhone": "",
+      "checkIn": "2027-02-01",
+      "checkOut": "2027-02-03",
+      "nights": 2,
+      "guests": 2,
+      "rooms": 1,
+      "subtotal": 25810,
+      "discount": 3872,
+      "tax": 2633,
+      "amount": 24571,
+      "appliedCoupon": "WINTER15",
+      "status": "CANCELLED",
+      "paymentRef": "TXN-753580",
+      "createdAt": "2026-12-28",
+      "confirmedAt": "2026-12-28T06:23:41.889Z",
+      "cancelledAt": "2026-12-28T06:23:41.906Z"
+    },
+    {
+      "id": "AUR-88924",
+      "userId": "C-60C99DA6",
+      "hotelId": "azure-cove-goa",
+      "hotelName": "Azure Cove Resort",
+      "roomName": "1× Deluxe King",
+      "roomsReserved": [
+        {
+          "roomId": "azure-cove-goa-dlx",
+          "quantity": 1
+        }
+      ],
+      "guestName": "Test Student",
+      "guestEmail": "student-1798357822507@example.com",
+      "guestPhone": "",
+      "checkIn": "2027-02-01",
+      "checkOut": "2027-02-03",
+      "nights": 2,
+      "guests": 2,
+      "rooms": 1,
+      "subtotal": 25810,
+      "discount": 3872,
+      "tax": 2633,
+      "amount": 24571,
+      "appliedCoupon": "WINTER15",
+      "status": "CANCELLED",
+      "paymentRef": "TXN-232098",
+      "createdAt": "2026-12-27",
+      "confirmedAt": "2026-12-27T07:50:22.869Z",
+      "cancelledAt": "2026-12-27T07:50:22.884Z"
+    },
+    {
+      "id": "AUR-76102",
+      "userId": "C-ED9BCC7B",
+      "hotelId": "azure-cove-goa",
+      "hotelName": "Azure Cove Resort",
+      "roomName": "1× Deluxe King",
+      "roomsReserved": [
+        {
+          "roomId": "azure-cove-goa-dlx",
+          "quantity": 1
+        }
+      ],
+      "guestName": "Test Student",
+      "guestEmail": "student-1798357559456@example.com",
+      "guestPhone": "",
+      "checkIn": "2027-02-01",
+      "checkOut": "2027-02-03",
+      "nights": 2,
+      "guests": 2,
+      "rooms": 1,
+      "subtotal": 25810,
+      "discount": 3872,
+      "tax": 2633,
+      "amount": 24571,
+      "appliedCoupon": "WINTER15",
+      "status": "CANCELLED",
+      "paymentRef": "TXN-860019",
+      "createdAt": "2026-12-27",
+      "confirmedAt": "2026-12-27T07:46:00.367Z",
+      "cancelledAt": "2026-12-27T07:46:00.399Z"
+    },
+    {
+      "id": "AUR-48213",
+      "userId": "C-1001",
+      "hotelId": "azure-cove-goa",
+      "hotelName": "Azure Cove Resort",
+      "roomName": "1× Deluxe King",
+      "roomsReserved": [
+        {
+          "roomId": "azure-cove-goa-dlx",
+          "quantity": 1
+        }
+      ],
+      "guestName": "Ananya Rao",
+      "guestEmail": "ananya@example.com",
+      "checkIn": "2027-01-14",
+      "checkOut": "2027-01-18",
+      "guests": 2,
+      "rooms": 1,
+      "subtotal": 51600,
+      "discount": 0,
+      "tax": 6192,
+      "amount": 57792,
+      "status": "CONFIRMED",
+      "paymentRef": "TXN-90311",
+      "createdAt": "2026-12-20"
+    }
+  ]
+}

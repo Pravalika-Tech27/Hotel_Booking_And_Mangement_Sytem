@@ -1,0 +1,53 @@
+{
+  "payments": [
+    {
+      "id": "TXN-753580",
+      "orderId": "ORD-41606A5F",
+      "bookingId": "AUR-24911",
+      "userId": "C-F6B21A9E",
+      "amount": 24571,
+      "currency": "INR",
+      "method": "UPI",
+      "status": "PAID",
+      "mode": "TEST",
+      "createdAt": "2026-12-28T06:23:41.847Z",
+      "verifiedAt": "2026-12-28T06:23:41.872Z"
+    },
+    {
+      "id": "TXN-232098",
+      "orderId": "ORD-4975AC19",
+      "bookingId": "AUR-88924",
+      "userId": "C-60C99DA6",
+      "amount": 24571,
+      "currency": "INR",
+      "method": "UPI",
+      "status": "PAID",
+      "mode": "TEST",
+      "createdAt": "2026-12-27T07:50:22.811Z",
+      "verifiedAt": "2026-12-27T07:50:22.820Z"
+    },
+    {
+      "id": "TXN-860019",
+      "orderId": "ORD-BC5FC256",
+      "bookingId": "AUR-76102",
+      "userId": "C-ED9BCC7B",
+      "amount": 24571,
+      "currency": "INR",
+      "method": "UPI",
+      "status": "PAID",
+      "mode": "TEST",
+      "createdAt": "2026-12-27T07:46:00.146Z",
+      "verifiedAt": "2026-12-27T07:46:00.185Z"
+    },
+    {
+      "id": "TXN-90311",
+      "orderId": "ORD-90311",
+      "bookingId": "AUR-48213",
+      "userId": "C-1001",
+      "amount": 57792,
+      "method": "Card",
+      "status": "PAID",
+      "createdAt": "2026-12-20T10:00:00.000Z"
+    }
+  ]
+}

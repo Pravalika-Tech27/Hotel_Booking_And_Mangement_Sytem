@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+**/.next/
+out/
+
+# Environment variables (keep .env.example)
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
